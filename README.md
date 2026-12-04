@@ -1,6 +1,5 @@
 # Ex.No.8 – Reproducing an Image Using Prompts for Image Generation
-## NAME: Rithika N
-## REG NO: 212223230172
+
 
 ## Aim:
 
